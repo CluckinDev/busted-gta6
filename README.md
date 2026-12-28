@@ -25,7 +25,7 @@ The base game takes the same small share of your BuckMe balance in all three cas
 ## Requirements
 
 - GTA VI **1.0.2.1**. Other versions are not supported.
-- [VISE](https://github.com/letilav0/VISE). Developed with 0.9.5.
+- [VISE](https://github.com/letilav0/VISE). Developed with a lightly modified 0.9.5, and not tested yet with the standard version.
 - Linux with **PengVIn**. For Windows, see below.
 
 ## Install
