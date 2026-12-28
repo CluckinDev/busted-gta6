@@ -1,6 +1,6 @@
 name = "Busted"
 version = "0.3.0"
-author = "Daimnik"
+author = "CluckinDev"
 description = "Hospital and arrest fees on BuckMe, by wanted stars. Giving up costs less than going down."
 library = "libbusted.so"
 requires = ["vise"]

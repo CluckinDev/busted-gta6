@@ -6,6 +6,8 @@ A single-player mod for GTA VI on PC.
 
 <!-- Screenshots go here -->
 
+> **Work in progress.** It is playable, but some things are not solved yet. See [Still to fix](#still-to-fix).
+
 The base game takes the same small share of your BuckMe balance in all three cases. This mod turns it into a fee that depends on your wanted stars.
 
 | What happened | Fee |
@@ -49,20 +51,26 @@ Settings are at the top of the scripts. The names and comments in the code are i
 
 - `busted/scripts/busted.luau`: `FRAIS` holds the three fees.
 
-## Known limits
+## Still to fix
 
-- With the standard VISE, the total is right but the amount the game shows on screen is still its own. The mod corrects your balance just after.
+- With the standard VISE, the right total is taken but the game still shows its own amount on screen.
+
+If you solve one of these, a pull request is very welcome.
 
 ## Build from source
 
 `./build.sh` compiles the small native module with any C compiler and puts the archives in `dist/`.
+
+## Make it yours
+
+Fork it, take it apart, fix what bothers you, or use it as the starting point for your own mod. You do not need to ask. The licence only asks that you keep the credits and share your version's source under the same terms.
 
 ## Credits
 
 - PengVIn (GPL-3.0): `pengvin_mod.h`, the mod interface
 - [VISE](https://github.com/letilav0/VISE) by letilav0 (MIT): the script engine this mod runs on
 
-Made with the help of Claude.
+Vibe-coded with Claude, tested in the game by hand.
 
 ## Licence
 
